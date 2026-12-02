@@ -1,0 +1,12 @@
+{
+    "name": "novaframe-push-server",
+    "version": "1.0.0",
+    "description": "Servidor de notificaciones push para la PWA de NovaFrame",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "web-push": "^3.6.7"
+    }
+}

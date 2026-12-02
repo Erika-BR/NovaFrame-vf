@@ -1,0 +1,16 @@
+{
+    "name": "NovaFrame - Producción audiovisual, VFX e inmersivo",
+    "short_name": "NovaFrame",
+    "description": "Agencia de producción audiovisual, VFX y experiencias inmersivas: servicios, portafolio, contacto y cotizaciones",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#F4F3F8",
+    "theme_color": "#F4F3F8",
+    "lang": "es",
+    "icons": [
+        { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    ]
+}

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F4F3F8">
+    <meta name="description" content="NovaFrame: producción audiovisual, VFX y experiencias inmersivas para marcas y empresas.">
+    <title>NovaFrame - Producción audiovisual, VFX y experiencias inmersivas</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icons/icon-192.png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Splash -->
+    <div id="splash">
+        <img src="icons/icon-192.png" alt="Logo NovaFrame" width="120" height="120">
+        <h1>NovaFrame</h1>
+        <p>Producción audiovisual, VFX y experiencias inmersivas</p>
+    </div>
+
+
+    <!-- INICIO: Shell (header y menú) -->
+    <header id="shell-header">
+        <a class="marca" href="#inicio" data-ir="inicio" aria-label="Ir al inicio"><img src="icons/icon-192.png" alt="" width="32" height="32"><span>NovaFrame</span></a>
+        <div class="acciones-header">
+            <button id="btn-admin" class="secundario" data-ir="admin">Administrador</button>
+            <span id="estado-red">En línea</span>
+        </div>
+    </header>
+
+    <nav id="shell-nav" aria-label="Principal">
+        <button data-ir="inicio" class="activo">Inicio</button>
+        <button data-ir="servicios">Servicios</button>
+        <button data-ir="portafolio">Portafolio</button>
+        <button data-ir="nosotros">Nosotros</button>
+        <button data-ir="contacto">Contacto</button>
+    </nav>
+
+
+    <!-- INICIO: Contenido principal -->
+    <main id="contenido">
+
+        <!-- INICIO -->
+        <section id="inicio" class="seccion">
+            <div class="hero">
+                <div class="hero-texto">
+                    <p class="etiqueta">Producción audiovisual · VFX · Inmersivo · Datos</p>
+                    <h2 class="titulo-hero">Video, efectos e historias inmersivas para tu marca.</h2>
+                    <p class="lead">Somos un estudio que produce contenido audiovisual de principio a fin: lo imaginamos, lo grabamos, lo animamos y lo dejamos listo para que lo muestres. También convertimos tus datos en dashboards que ayudan a decidir.</p>
+                    <div class="botones">
+                        <button data-ir="servicios">Ver servicios</button>
+                        <button data-ir="portafolio" class="secundario">Ver portafolio</button>
+                        <button data-ir="contacto" class="secundario">Contactar</button>
+                        <button id="btn-instalar" class="secundario" hidden>Instalar aplicación</button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <span class="aura" aria-hidden="true"></span>
+                    <img src="icons/icon-512.png" alt="Logo de NovaFrame" width="512" height="512">
+                </div>
+            </div>
+
+
+            <div class="mvv">
+                <article class="mvv-card reveal">
+                    <!-- inicio: icono misión -->
+                    <span class="mvv-icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>
+                    <!-- fin: icono misión -->
+                    <h3>Misión</h3>
+                    <p>Crear contenido audiovisual, efectos visuales y experiencias inmersivas que ayuden a cada marca a contar lo que hace con imagen, sonido y tecnología de calidad.</p>
+                </article>
+                <article class="mvv-card reveal">
+                    <!-- inicio: icono visión -->
+                    <span class="mvv-icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+                    <!-- fin: icono visión -->
+                    <h3>Visión</h3>
+                    <p>Ser un estudio creativo reconocido en la región por unir producción audiovisual, tecnología inmersiva y análisis de datos en un solo lugar.</p>
+                </article>
+            </div>
+
+
+            <div class="avisos reveal">
+                <div class="campana" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
+                <div class="avisos-texto">
+                    <h3>Avisos de NovaFrame</h3>
+                    <p>Activa los avisos para recibir la confirmación de tus mensajes y cotizaciones.</p>
+                    <p id="msg-push" role="status"></p>
+                </div>
+                <div class="avisos-acciones">
+                    <p id="estado-avisos" class="estado-avisos">Comprobando...</p>
+                    <button id="btn-notificaciones">Activar avisos</button>
+                    <button id="btn-probar" class="secundario" hidden>Ver aviso de ejemplo</button>
+                </div>
+            </div>
+
+            <h3 class="subtitulo">Valores</h3>
+            <ul class="valores-lista reveal"><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg></span>Creatividad</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.4 4.2 1 6-5.3-2.8-5.3 2.8 1-6L3.3 9.4l6-.9z"/></svg></span>Calidad</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>Compromiso</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>Innovación</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>Honestidad</li></ul>
+
+            <h3 class="subtitulo">Cómo trabajamos</h3>
+            <div class="proceso reveal" id="proceso">
+                <div class="pasos">
+                    <div class="linea"><span id="linea-progreso"></span></div>
+                    <button class="paso activo" data-paso="0"><b>1</b><span>Brief</span></button>
+                    <button class="paso" data-paso="1"><b>2</b><span>Preproducción</span></button>
+                    <button class="paso" data-paso="2"><b>3</b><span>Producción</span></button>
+                    <button class="paso" data-paso="3"><b>4</b><span>Postproducción</span></button>
+                    <button class="paso" data-paso="4"><b>5</b><span>Entrega</span></button>
+                </div>
+                <div class="detalle-paso" id="detalle-paso" aria-live="polite">
+                    <h4 id="paso-titulo"></h4>
+                    <p id="paso-texto"></p>
+                    <p class="entrega" id="paso-entrega"></p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion" hidden>
+            <h2>Catálogo de servicios</h2>
+            <p class="lead">Elige el servicio que necesitas y pide tu cotización en un minuto.</p>
+
+            <div class="rejilla servicios">
+                <article class="servicio reveal">
+                    <svg class="glifo" viewBox="0 0 240 160" aria-hidden="true"><rect x="8" y="8" width="224" height="144" rx="6" fill="none" stroke="currentColor" stroke-width="6"/><path d="M98 50v60l52-30z" fill="currentColor"/></svg>
+                    <h3>Producción audiovisual</h3>
+                    <p>Imagen y sonido de calidad, desde la idea hasta el archivo final.</p>
+                    <ul><li>Spots publicitarios</li><li>Videos corporativos</li><li>Contenido para redes</li></ul>
+                    <div class="botones"><button data-cotizar="Producción audiovisual">Cotizar</button><button class="secundario" data-trabajos="Producción audiovisual">Ver trabajos</button></div>
+                </article>
+
+                <article class="servicio reveal">
+                    <svg class="glifo" viewBox="0 0 240 160" aria-hidden="true"><rect x="16" y="34" width="106" height="106" fill="none" stroke="currentColor" stroke-width="6"/><rect x="62" y="16" width="106" height="106" fill="none" stroke="currentColor" stroke-width="6" opacity=".55"/><rect x="108" y="44" width="106" height="100" fill="currentColor"/></svg>
+                    <h3>VFX</h3>
+                    <p>Efectos visuales que unen lo digital con lo real.</p>
+                    <ul><li>Composición de tomas</li><li>Animación 2D y 3D</li><li>Motion graphics</li></ul>
+                    <div class="botones"><button data-cotizar="VFX">Cotizar</button><button class="secundario" data-trabajos="VFX">Ver trabajos</button></div>
+                </article>
+
+                <article class="servicio reveal">
+                    <svg class="glifo" viewBox="0 0 240 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="6"><circle cx="120" cy="80" r="72"/><ellipse cx="120" cy="80" rx="72" ry="26"/><ellipse cx="120" cy="80" rx="28" ry="72"/></g><circle cx="120" cy="80" r="9" fill="currentColor"/></svg>
+                    <h3>Experiencias inmersivas</h3>
+                    <p>Ponemos a tu cliente dentro de la historia.</p>
+                    <ul><li>Recorridos virtuales 360°</li><li>Realidad virtual y aumentada</li><li>Contenido interactivo</li></ul>
+                    <div class="botones"><button data-cotizar="Experiencia inmersiva">Cotizar</button><button class="secundario" data-trabajos="Experiencia inmersiva">Ver trabajos</button></div>
+                </article>
+
+                <article class="servicio reveal">
+                    <svg class="glifo" viewBox="0 0 240 160" aria-hidden="true"><g fill="currentColor"><rect x="20" y="90" width="38" height="60" rx="4"/><rect x="76" y="50" width="38" height="100" rx="4"/><rect x="132" y="72" width="38" height="78" rx="4"/><rect x="188" y="16" width="38" height="134" rx="4"/></g></svg>
+                    <h3>Análisis de datos</h3>
+                    <p>Tus datos convertidos en decisiones claras.</p>
+                    <ul><li>Dashboards en Power BI</li><li>Limpieza y modelado de datos</li><li>KPIs e informes</li></ul>
+                    <div class="botones"><button data-cotizar="Análisis de datos">Cotizar</button><button class="secundario" data-trabajos="Análisis de datos">Ver trabajos</button></div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- PORTAFOLIO -->
+        <section id="portafolio" class="seccion" hidden>
+            <h2>Portafolio</h2>
+            <p class="lead"> Proyectos que cuentan historia. Toca uno para ver más.</p>
+
+            <div class="filtros" id="filtros">
+                <button class="activo" data-filtro="todos">Todos</button>
+                <button class="secundario" data-filtro="Producción audiovisual">Producción audiovisual</button>
+                <button class="secundario" data-filtro="VFX">VFX</button>
+                <button class="secundario" data-filtro="Experiencia inmersiva">Experiencia inmersiva</button>
+                <button class="secundario" data-filtro="Análisis de datos">Análisis de datos</button>
+            </div>
+
+            <div class="rejilla" id="galeria">
+
+                <!-- Proyecto - 1. Análisis de datos -->
+                <article class="proyecto reveal" tabindex="0" role="button" data-servicio="Análisis de datos"
+                    data-grande="img/portafolio/analisis1.jpg" data-video="" data-embed=""
+                    data-detalle="Dashboard en Power BI sobre cómo la inteligencia artificial está cambiando la creación de contenido digital: adopción por industria y por país, herramientas de IA más usadas, ingresos atribuidos a la IA y pérdida de empleos. Se puede filtrar por país, año e industria.">
+                    <img src="img/portafolio/analisis1.jpg" alt="Dashboard Impacto de la IA en la creación de contenido digital" width="1047" height="720" loading="lazy">
+                    <div class="cuerpo">
+                        <span class="chip">Análisis de datos</span>
+                        <h3>Impacto de la IA en el contenido digital</h3>
+                        <p>Adopción de IA por industria, país y año, con filtros interactivos.</p>
+                        <p class="techs"><span>Power BI</span><span>Mapas</span><span>Filtros</span></p>
+                    </div>
+                </article>
+
+                 <!-- Proyecto - 1.1 Análisis de datos -->
+                <article class="proyecto reveal" tabindex="0" role="button" data-servicio="Análisis de datos"
+                    data-grande="img/portafolio/analisis1_1.jpeg" data-video="" data-embed=""
+                    data-detalle="Dashboard en Power BI que compara cinco herramientas de IA para programar: cuántos programadores las usan, cuánto confían en ellas, cuáles son las más usadas, qué funciones tiene cada una y qué países escriben más código con IA. Incluye filtros por herramienta y por país.">
+                    <img src="img/portafolio/analisis1_1.jpeg" alt="Dashboard ¿Qué IA conviene usar para programar?" width="1157" height="680" loading="lazy">
+                    <div class="cuerpo">
+                        <span class="chip">Análisis de datos</span>
+                        <h3>¿Qué IA conviene usar para programar?</h3>
+                        <p>Cinco herramientas de IA comparadas: uso, confianza y funciones, con filtros por herramienta y país.</p>
+                        <p class="techs"><span>Power BI</span><span>Mapas</span><span>Filtros</span></p>
+                    </div>
+                </article>
+
+                <!-- Proyecto - 2. Animación 3D -->
+                <article class="proyecto es-video vertical reveal" tabindex="0" role="button" data-servicio="VFX"
+                    data-video="img/portafolio/animacion3D_1.mp4"
+                    data-detalle="Toma vertical con un efecto de fuego integrado sobre la mano, trabajado junto con la animación 3D que se ve en el monitor del estudio.">
+                    <img src="img/portafolio/animacion3D_1.jpg" alt="Efecto de fuego sobre la mano en un video vertical" width="540" height="960" loading="lazy">
+                    <div class="cuerpo">
+                        <span class="chip">VFX</span>
+                        <h3>Animación 3D: efecto de fuego</h3>
+                        <p>Video vertical con un efecto visual integrado a la toma real.</p>
+                        <p class="techs"><span>Animación 3D</span><span>Composición</span><span>Video vertical</span></p>
+                    </div>
+                </article>
+
+                <!-- Proyecto - 2.1 Animación 3D  -->
+                <article class="proyecto reveal" tabindex="0" role="button" data-servicio="VFX"
+                    data-grande="img/portafolio/animacion3D_2.jpeg" data-video=""
+                    data-detalle="Modelado 3D de un personaje en Blender: forma, detalles, colores y materiales listos para animar.">
+                    <img src="img/portafolio/animacion3D_2.jpeg" alt="Modelo 3D de un personaje en Blender" width="1600" height="803" loading="lazy">
+                    <div class="cuerpo">
+                        <span class="chip">VFX</span>
+                        <h3>Modelado 3D de personaje</h3>
+                        <p>Personaje modelado en Blender, listo para animar.</p>
+                        <p class="techs"><span>Blender</span><span>Modelado 3D</span><span>Materiales</span></p>
+                    </div>
+                </article>
+
+                <!-- Proyecto - 3. Experiencia inmersiva -->
+                <article class="proyecto es-video reveal" tabindex="0" role="button" data-servicio="Experiencia inmersiva"
+                    data-video="img/portafolio/experienica_inm1.mp4"
+                    data-detalle="Experiencia interactiva por el sistema solar: el usuario se mueve por el espacio, elige planetas y descubre cuáles se van desbloqueando al avanzar.">
+                    <img src="img/portafolio/experienica_inm1.jpg" alt="Experiencia interactiva del sistema solar con Marte y Neptuno" width="1280" height="566" loading="lazy">
+                    <div class="cuerpo">
+                        <span class="chip">Experiencia inmersiva</span>
+                        <h3>Recorrido por el sistema solar</h3>
+                        <p>Experiencia interactiva en 3D para explorar los planetas.</p>
+                        <p class="techs"><span>Unity</span><span>Interactivo</span><span>3D</span></p>
+                    </div>
+                </article>
+
+                <!-- Proyecto - 4. Producción audiovisual -->
+                <article class="proyecto es-video reveal" tabindex="0" role="button" data-servicio="Producción audiovisual"
+                    data-video="img/portafolio/produccion_au1.mp4"
+                    data-detalle="Video grabado en el campus de la UTH con un dirigible 3D integrado al cielo mediante composición.">
+                    <img src="img/portafolio/produccion_au1.jpg" alt="Campus de la UTH con un dirigible 3D en el cielo" width="848" height="480" loading="lazy">
+                    <div class="cuerpo">
+                        <span class="chip">Producción audiovisual</span>
+                        <h3>Campus UTH con dirigible 3D</h3>
+                        <p>Toma real del campus con un objeto 3D integrado.</p>
+                        <p class="techs"><span>Video</span><span>Composición</span><span>VFX</span></p>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Ventana del proyecto -->
+            <dialog id="modal-proyecto" aria-labelledby="modal-titulo">
+                <button id="modal-cerrar" class="cerrar secundario" aria-label="Cerrar">×</button>
+                <div id="modal-visual" class="modal-visual"></div>
+                <div class="modal-cuerpo">
+                    <span id="modal-chip" class="chip"></span>
+                    <h3 id="modal-titulo"></h3>
+                    <p id="modal-texto"></p>
+                    <p id="modal-techs" class="techs"></p>
+                    <button id="modal-cotizar">Cotizar algo así</button>
+                </div>
+            </dialog>
+        </section>
+
+        <!-- INICIO: Nosotros -->
+        <section id="nosotros" class="seccion" hidden>
+            <h2>¿Quiénes somos?</h2>
+            <p class="lead">Somos un equipo fundador de estudiantes de la Universidad Tecnológica de Huejotzingo que une producción audiovisual, desarrollo web y análisis de datos.</p>
+
+            <div class="historia reveal">
+                <div class="historia-texto">
+                    <h3>Nuestra historia</h3>
+                    <p>NovaFrame nació en las aulas de la UTH, cuando cuatro compañeros quisimos juntar lo que cada uno sabe hacer: contar historias con video, programar aplicaciones y entender datos.</p>
+                    <p>Hoy trabajamos como un estudio pequeño donde cada proyecto pasa por las manos de todo el equipo.</p>
+                </div>
+                <img class="foto-equipo" src="img/nosotros.png" alt="El equipo de NovaFrame frente al logo de la agencia" width="1280" height="720" loading="lazy" onerror="this.remove()">
+            </div>
+
+            <ul class="cifras reveal">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><strong>4</strong><span>integrantes</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg><strong>4</strong><span>servicios</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4M4 4h14l-3 5 3 5H4"/></svg><strong>5</strong><span>etapas por proyecto</span></li>
+            </ul>
+
+            <h3 class="subtitulo">El equipo</h3>
+            <div class="rejilla equipo">
+                <article class="persona reveal">
+                    <div class="foto"><span class="iniciales" aria-hidden="true">LB</span><img src="img/equipo/LuisAngel.jpg" alt="Foto de Luis Ángel Balderas García" onerror="this.remove()"></div>
+                    <h3>Luis Ángel Balderas García</h3>
+                    <p class="rol">Experiencias inmersivas</p>
+                    <p class="bio">Diseña y programa experiencias interactivas: recorridos 360°, realidad aumentada y contenido que se explora desde el celular.</p>
+                    <p class="techs"><span>JavaScript</span><span>WebXR</span><span>Unity</span></p>
+                </article>
+                <article class="persona reveal">
+                    <div class="foto"><span class="iniciales" aria-hidden="true">SA</span><img src="img/equipo/SimriAtlai.jpeg" alt="Foto de Simri Atlai Aguilar Fuentes" onerror="this.remove()"></div>
+                    <h3>Simri Atlai Aguilar Fuentes</h3>
+                    <p class="rol">VFX</p>
+                    <p class="bio">Crea los efectos visuales y la animación: compone tomas, anima en 2D y 3D y da vida a los gráficos del estudio.</p>
+                    <p class="techs"><span>After Effects</span><span>Blender</span><span>Composición</span></p>
+                </article>
+                <article class="persona reveal">
+                    <div class="foto"><span class="iniciales" aria-hidden="true">EB</span><img src="img/equipo/Erika.jpeg" alt="Foto de Erika Benítez Romero" onerror="this.remove()"></div>
+                    <h3>Erika Benítez Romero</h3>
+                    <p class="rol">Programadora</p>
+                    <p class="bio">Programa el servidor, los formularios y las notificaciones, y define qué se construye primero como dueña del proyecto.</p>
+                    <p class="techs"><span>Node.js</span><span>JavaScript</span><span>Push</span></p>
+                </article>
+                <article class="persona reveal">
+                    <div class="foto"><span class="iniciales" aria-hidden="true">DP</span><img src="img/equipo/DanielaCamila.jpeg" alt="Foto de Daniela Camila Portillo Perea" onerror="this.remove()"></div>
+                    <h3>Daniela Camila Portillo Perea</h3>
+                    <p class="rol">Analista de datos</p>
+                    <p class="bio">Convierte los datos de los clientes en dashboards claros en Power BI para decidir con evidencia.</p>
+                    <p class="techs"><span>Power BI</span><span>Excel</span><span>Modelado de datos</span></p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion" hidden>
+            <h2>Contáctanos</h2>
+            <p class="lead">Escríbenos un mensaje o pide una cotización.</p>
+
+            <div class="datos-rapidos">
+                <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><strong>Correo</strong><span>contacto@novaframe.mx</span></div></div>
+                <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><strong>Teléfono</strong><span>+52 227 000 0000</span></div></div>
+                <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>Horario</strong><span>Lunes a viernes, 9:00am a 7:00pm </span></div></div>
+            </div>
+
+            <div class="contacto-grid">
+                <div class="panel formulario">
+                    <div class="pestanas" role="tablist">
+                        <button id="tab-mensaje" class="activo" role="tab">Enviar mensaje</button>
+                        <button id="tab-cotizacion" class="secundario" role="tab">Pedir cotización</button>
+                    </div>
+
+                    <form id="form-mensaje" novalidate>
+                        <label for="m-nombre">Nombre</label>
+                        <input type="text" id="m-nombre" maxlength="80" placeholder="Ana López" autocomplete="name" required>
+                        <label for="m-correo">Correo</label>
+                        <input type="email" id="m-correo" maxlength="120" placeholder="ana@empresa.com" autocomplete="email" required>
+                        <label for="m-telefono">Teléfono (opcional)</label>
+                        <input type="tel" id="m-telefono" maxlength="30" placeholder="222 123 4567" autocomplete="tel">
+                        <label for="m-texto">Mensaje</label>
+                        <textarea id="m-texto" maxlength="1000" rows="5" placeholder="Cuéntanos qué necesitas" required></textarea>
+                        <button type="submit">Enviar mensaje</button>
+                    </form>
+
+                    <form id="form-cotizacion" novalidate hidden>
+                        <div class="fila">
+                            <div><label for="c-nombre">Nombre</label>
+                            <input type="text" id="c-nombre" maxlength="80" placeholder="Ana López" autocomplete="name" required></div>
+                            <div><label for="c-correo">Correo</label>
+                            <input type="email" id="c-correo" maxlength="120" placeholder="ana@empresa.com" autocomplete="email" required></div>
+                        </div>
+                        <div class="fila">
+                            <div><label for="c-telefono">Teléfono (opcional)</label>
+                            <input type="tel" id="c-telefono" maxlength="30" placeholder="222 123 4567" autocomplete="tel"></div>
+                            <div><label for="c-servicio">Servicio</label>
+                            <select id="c-servicio" required>
+                                <option value="Producción audiovisual">Producción audiovisual</option>
+                                <option value="VFX">VFX</option>
+                                <option value="Experiencia inmersiva">Experiencia inmersiva</option>
+                                <option value="Análisis de datos">Análisis de datos</option>
+                            </select></div>
+                        </div>
+                        <label for="c-descripcion">Describe tu proyecto</label>
+                        <textarea id="c-descripcion" maxlength="1000" rows="3" placeholder="Qué quieres hacer, para quién y para qué" required></textarea>
+                        <div class="fila">
+                            <div><label for="c-presupuesto">Presupuesto aproximado</label>
+                            <select id="c-presupuesto" required>
+                                <option>Menos de $10,000</option>
+                                <option>$10,000 a $30,000</option>
+                                <option>$30,000 a $80,000</option>
+                                <option>Más de $80,000</option>
+                                <option selected>Aún no lo sé</option>
+                            </select></div>
+                            <div><label for="c-entrega">Entrega deseada (opcional)</label>
+                            <input type="date" id="c-entrega"></div>
+                        </div>
+                        <button type="submit">Pedir cotización</button>
+                    </form>
+
+                    <p id="msg-form" role="status"></p>
+                    <p id="pendientes" class="nota"></p>
+                </div>
+
+                <div class="panel ubicacion">
+                    <h3>Dónde estamos</h3>
+                    <p class="nota">Huejotzingo, Puebla, México.</p>
+                    <iframe class="mapa" title="Mapa de ubicación de NovaFrame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        src="https://maps.google.com/maps?q=Huejotzingo%2C%20Puebla%2C%20M%C3%A9xico&amp;z=14&amp;output=embed"></iframe>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INICIO: Administrador -->
+        <section id="admin" class="seccion" hidden>
+            <div class="admin-cabecera">
+                <div class="icono-admin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><circle cx="12" cy="10" r="2.5"/><path d="M7.5 17c.8-2 2.5-3 4.5-3s3.7 1 4.5 3"/></svg></div>
+                <h2>Administrador</h2>
+            </div>
+
+            <div id="admin-login" class="panel angosto">
+                <h3>Iniciar sesión</h3>
+                <form id="form-login" novalidate>
+                    <label for="a-usuario">Usuario</label>
+                    <input type="text" id="a-usuario" autocomplete="username" required>
+                    <label for="a-clave">Contraseña</label>
+                    <input type="password" id="a-clave" autocomplete="current-password" required>
+                    <button type="submit">Entrar</button>
+                </form>
+                <p id="msg-login" role="status"></p>
+            </div>
+
+            <div id="admin-panel" hidden>
+                <div class="botones">
+                    <button id="btn-salir" class="secundario">Cerrar sesión</button>
+                </div>
+                <p id="msg-admin" role="status"></p>
+
+                <div class="resumen">
+                    <div class="tarjeta"><span id="cont-nuevas">0</span><p>Cotizaciones nuevas</p></div>
+                    <div class="tarjeta"><span id="cont-proceso">0</span><p>En proceso</p></div>
+                    <div class="tarjeta"><span id="cont-terminadas">0</span><p>Terminadas</p></div>
+                    <div class="tarjeta"><span id="cont-mensajes">0</span><p>Mensajes nuevos</p></div>
+                </div>
+
+                <div class="admin-columnas">
+                    <div class="columna">
+                        <h3>Mensajes</h3>
+                        <div id="lista-mensajes" class="lista"></div>
+                    </div>
+                    <div class="columna">
+                        <h3>Cotizaciones</h3>
+                        <label for="filtro-estado">Mostrar</label>
+                        <select id="filtro-estado">
+                            <option value="todas">Todas</option>
+                            <option>Nueva</option>
+                            <option>En proceso</option>
+                            <option>Terminada</option>
+                        </select>
+                        <div id="lista-cotizaciones" class="lista"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- INICIO: Footer -->
+    <footer id="shell-footer">
+        <p>NovaFrame</p>
+        <p>Producción audiovisual, VFX y experiencias inmersivas</p>
+    </footer>
+
+    <!-- INICIO: Scripts -->
+    <script src="js/sync.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
